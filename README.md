@@ -61,4 +61,4 @@ the controller error handling and tests where the generated code was too thin.
   tests and the mock API, but some APIs require `%20`.
 
 ## Recording link
-[Recording link](https://example.com/recording)
+[Recording link](https://drive.google.com/file/d/1HJq21r1kdh3VEx9bIlU_7TH7YpjyTNYt/view?usp=sharing)
